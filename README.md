@@ -6,8 +6,11 @@
 
 ### 👨🏻‍💻 &nbsp;About Me
 
-💡 &nbsp;I like to explore new technologies and develop cloud architecture for SME. Passionate  about  data-driven  business  and  business  intelligence;\
-🎓 &nbsp;I'm currently studying [Master Science of Business Analytics](https://msba.nus.edu.sg/) at the National University of Singapore.\
+💡 &nbsp;I like to explore new technologies. Passionate  about  data-driven  business  and  business  intelligence;\
+
+📄I am now working at [Huawei Cloud](https://www.huaweicloud.com/intl/en-us/), as a cloud solution architect, specifically responsible for the business model and pricing strategy of Huawei's AI-related services ([LLM](https://github.com/huawei-noah/Pretrained-Language-Model) included);\
+
+🎓 &nbsp;I'm pursued my graduation in [Master Science of Business Analytics](https://msba.nus.edu.sg/) at the National University of Singapore.\
 🌱 &nbsp;I'm on track for learning more about Natural Language Processing for Algorithm Research, Automated Trading in Investment, and Cloud Computing for Modern Serverless Architecture.\
 ✍️ &nbsp;In my free time, I'm a [Landscape Photographer](https://www.gaohaojun.com/) and [Blog Writing](https://gaohaojun.cn/Blog/) as hobbies/side hustles.\
 💬 &nbsp;I'm also a [AWS Community Builder](https://aws.amazon.com/developer/community/community-builders/) now, so feel free to reach out to me for cloud service discussion, or just for something interesting.\
@@ -77,4 +80,4 @@
 
 
 -----
-Last Edited on: 11/29/2021
+Last Edited on: 07/22/2023
