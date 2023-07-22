@@ -6,12 +6,13 @@
 
 ### 👨🏻‍💻 &nbsp;About Me
 
-💡 &nbsp;I like to explore new technologies and unfold cloud architecture for SMEs. Passionate about data-driven business and business intelligence;\
-📄I am now working at [Huawei Cloud](https://www.huaweicloud.com/intl/en-us/), as a cloud solution architect, specifically responsible for the business model and pricing strategy of Huawei's AI-related services ([LLM](https://github.com/huawei-noah/Pretrained-Language-Model) included);\
+&nbsp;I like to explore new technologies and unfold cloud architecture for SMEs. Passionate about data-driven business and business intelligence;\
+
+💡 I am now working at [Huawei Cloud](https://www.huaweicloud.com/intl/en-us/), as a cloud solution architect, specifically responsible for the business model and pricing strategy of Huawei's AI-related services ([LLM](https://github.com/huawei-noah/Pretrained-Language-Model) included);\
 🎓 &nbsp;I'm pursued my graduation in [Master Science of Business Analytics](https://msba.nus.edu.sg/) at the National University of Singapore.\
 🌱 &nbsp;I'm on track to learn more about Natural Language Processing for Algorithm Research, Automated Trading in Investment, and Cloud Computing for Modern Serverless Architecture.\
 ✍️ &nbsp;In my free time, I'm a [Landscape Photographer](https://www.gaohaojun.com/); [Blog Writing](https://gaohaojun.cn/Blog/) as hobbies/side hustles.\
-💬 &nbsp;I'm also a [AWS Community Builder](https://aws.amazon.com/developer/community/community-builders/) now, so feel free to reach out to me for cloud discussion, or just something interesting.\
+💬 &nbsp;I'm also a [AWS Community Builder](https://aws.amazon.com/developer/community/community-builders/), feel free to reach out to me for cloud discussion, or just something interesting.\
 ✉️ &nbsp;You can shoot me an email at vincentgaohj@gmail.com! I'll respond as quick as I can and I'm always open to feedbacks and suggestions!\
 📄 &nbsp;Please have a look at my [Résumé](https://gaohaojun.cn/markdown-cv/) for more Cliché about me. 
 
