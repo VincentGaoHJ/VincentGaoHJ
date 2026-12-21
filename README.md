@@ -1,82 +1,32 @@
-![Haojun Gao](https://raw.githubusercontent.com/VincentGaoHJ/VincentGaoHJ/master/assets/image.jpg)
+![Haojun (Vincent) Gao](https://raw.githubusercontent.com/VincentGaoHJ/VincentGaoHJ/main/assets/image.jpg)
 
-<img alt="Night Coding" src="./assets/Hand%20Wave.gif" width='40' align="left"/><h2>Hey there! I'm [Haojun Gao](https://gaohaojun.cn/)</h2>
+# Hi, I'm [Haojun (Vincent) Gao](https://vincentgaohj.com/)
 
-![](https://komarev.com/ghpvc/?username=VincentGaoHJ)
+AI Solution Architect at [DeepSeek](https://www.deepseek.com/), exploring early commercialization — primarily B2B commercial partnerships and new business directions. Based in Beijing.
 
-### 👨🏻‍💻 &nbsp;About Me
+Previously at [Huawei Cloud](https://www.huaweicloud.com/), working across LLM industry solutions, gaming AI, and public-cloud pricing and business design. Earlier roles span quantitative research, cloud infrastructure, and an early-stage startup.
 
-&nbsp;I like to explore new technologies and unfold cloud architecture for SMEs. Passionate about data-driven business and business intelligence;\
+Outside work, usually on the road with a camera — photographing landscapes along the way and writing about the markets and technologies shaping the world.
 
-💡 I am now working at [Huawei Cloud](https://www.huaweicloud.com/intl/en-us/), as a cloud solution architect, specifically responsible for the business model and pricing strategy of Huawei's AI-related services ([LLM](https://github.com/huawei-noah/Pretrained-Language-Model) included);\
-🎓 &nbsp;I'm pursued my graduation in [Master Science of Business Analytics](https://msba.nus.edu.sg/) at the National University of Singapore.\
-🌱 &nbsp;I'm on track to learn more about Natural Language Processing for Algorithm Research, Automated Trading in Investment, and Cloud Computing for Modern Serverless Architecture.\
-✍️ &nbsp;In my free time, I'm a [Landscape Photographer](https://www.gaohaojun.com/); [Blog Writing](https://gaohaojun.cn/Blog/) as hobbies/side hustles.\
-💬 &nbsp;I'm also a [AWS Community Builder](https://aws.amazon.com/developer/community/community-builders/), feel free to reach out to me for cloud discussion, or just something interesting.\
-✉️ &nbsp;You can shoot me an email at vincentgaohj@gmail.com! I'll respond as quick as I can and I'm always open to feedbacks and suggestions!\
-📄 &nbsp;Please have a look at my [Résumé](https://gaohaojun.cn/markdown-cv/) for more Cliché about me. 
+**Focus areas**
 
-<img alt="Night Coding" src="https://raw.githubusercontent.com/VincentGaoHJ/VincentGaoHJ/master/assets/Night-Coding.gif" align="right"/>
+Early-stage commercialization · B2B partnerships · Cloud solution architecture · Public-cloud pricing and business design · Applied machine learning & NLP · Quantitative finance
 
-### 🛠 &nbsp;Tech Stack
+**Education**
 
-![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)&nbsp;
-![C++](https://img.shields.io/badge/-C++-05122A?style=flat&logo=C%2B%2B&logoColor=00599C)&nbsp;
-![R (Statistics)](https://img.shields.io/badge/-R-05122A?style=flat&logo=R&logoColor=276DC3)\
-![Django](https://img.shields.io/badge/-Django-05122A?style=flat&logo=django&logoColor=092E20)&nbsp;
-![Flask](https://img.shields.io/badge/-Flask-05122A?style=flat&logo=flask)&nbsp;\
-![HTML](https://img.shields.io/badge/-HTML-05122A?style=flat&logo=HTML5)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-05122A?style=flat&logo=CSS3&logoColor=1572B6)&nbsp;\
-![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;
-![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)&nbsp;
-![Markdown](https://img.shields.io/badge/-Markdown-05122A?style=flat&logo=markdown)
+- M.Sc. in Business Analytics — National University of Singapore
+- Dual B.Sc. in Computer Science and Finance — UESTC
 
+**Toolkit**
 
+- **Languages:** Python, Java, C/C++, SQL
+- **Machine learning & data:** PyTorch, TensorFlow, XGBoost, scikit-learn, Spark, Hadoop
+- **Cloud:** AWS, Huawei Cloud, serverless architecture, CI/CD
 
-### 👨🏻‍💻My Latest Blog Posts
-<!-- BLOG-POST-LIST:START -->
+**Find me**
 
-🎓 Latest Posts about Machine Learning 
+[Website](https://vincentgaohj.com/) · [Photography](https://gallery.vincentgaohj.com/) · [Writing](https://vincentgaohj.com/Blog/) · [CV](https://vincentgaohj.com/markdown-cv/) · [LinkedIn](https://www.linkedin.com/in/haojun-gao/) · [Instagram](https://www.instagram.com/vincent_gaohj/) · [Email](mailto:vincentgaohj@163.com)
 
-- [LAMBADA Method: How to use Data Augmentation in NLU?](https://gaohaojun.cn/Blog/2021/10/30/LAMBADA-Method-How-to-use-Data-Augmentation-in-NLU/)
-- [Not Enough Data? Deep Learning to the Rescue!](https://gaohaojun.cn/Blog/2021/10/26/Not-Enough-Data-Deep-Learning-to-the-Rescue/)
-- [More...](https://gaohaojun.cn/Blog/)
+![Profile views](https://komarev.com/ghpvc/?username=VincentGaoHJ)
 
-💬Latest Posts about Cloud Computing Services
-
-- [AWS Certified Machine Learning (Specialty) - Topic 1: Data Engineering](https://gaohaojun.cn/Blog/2021/04/18/AWS-Machine-Learning-Specialty-1-Data-Engineer/)
-- [AWS Solution Architect(Associate) - Topic 10: Serverless Architecture](https://gaohaojun.cn/Blog/2021/04/16/AWS-Solution-Architect-Associate-10-Serverless/)
-- [EKK Solution for Log Analytics Platform](https://gaohaojun.cn/Blog/2021/04/06/EKK-Solution-for-Log-Analytics-Platform/)
-- [More...](https://gaohaojun.cn/Blog/categories/)
-
-🌱Latest Posts about Full Stack Development
-
-- [Modern Android Architecture via MVVM + JetPack](https://gaohaojun.cn/Blog/2021/08/04/Modern-Android-Architecture-via-MVVM-JetPack/)
-- [More...](https://gaohaojun.cn/Blog/categories/)
-
-<!-- BLOG-POST-LIST:END -->
-
-### ⚙️ &nbsp;GitHub Analytics
-
-<p align="center">
-<a href="https://github.com/VincentGaoHJ">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=VincentGaoHJ&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=VincentGaoHJ&layout=compact&langs_count=8&theme=algolia"/>
-</a>
-</p>
-
-
-### 🤝🏻 &nbsp;Connect with Me
-
-<p align="center">
-<a href="https://gaohaojun.cn/Blog/"><img src="https://img.shields.io/badge/-Tech Blog-blue?style=flat&logo=Google-Chrome&logoColor=white"/></a>
-<a href="https://www.gaohaojun.com/"><img src="https://img.shields.io/badge/-Photo Gallery-blueviolet?style=flat&logo=Google-Chrome&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/haojun-gao/"><img src="https://img.shields.io/badge/-Haojun%20Gao-0077B5?style=flat&logo=Linkedin&logoColor=white"/></a>
-<a href="mailto:haojun.gao@u.nus.edu"><img src="https://img.shields.io/badge/-Mail-D14836?style=flat&logo=Gmail&logoColor=white"/></a>
-<a href="https://www.instagram.com/vincent_gaohj/"><img src="https://img.shields.io/badge/-Instagram-E4405F?style=flat&logo=Instagram&logoColor=white"/></a>
-</p>
-
-
-
------
-Last Edited on: 07/13/2023
+*Last updated: December 2026*
